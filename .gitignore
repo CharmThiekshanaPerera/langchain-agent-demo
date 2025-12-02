@@ -1,0 +1,56 @@
+# =========================
+# Python / LangChain Project
+# =========================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Local environment variables & secrets
+.env
+.env.*
+*.env
+
+# Databases / local data (if you add later)
+*.db
+*.sqlite3
+*.sqlite
+*.jsonl
+
+# Jupyter notebooks checkpoints (if you use them later)
+.ipynb_checkpoints/
+
+# pytest / coverage (if you add tests later)
+.pytest_cache/
+.coverage
+htmlcov/
